@@ -1,24 +1,25 @@
 ### vim vimrc 세팅하여 내 마음에 쏙 들게 사용해보자
-$ vi ~/.vimrc
 
-" Syntax Highlighting
-if has(“syntax”)
-    syntax on
-endif
-set autoindent
-set cindent
-set nu
-set ts=2
-set shiftwidth=2
-" 마지막으로 수정된 곳에 커서를 위치함
-au BufReadPost *
-\ if line("'\"") > 0 && line("'\"") <= line("$") |
-\ exe "norm g`\"" |
-\ endif
-set laststatus=2 " 상태바 표시를 항상한다
-set statusline=\ %<%l:%v\ [%P]%=%a\ %h%m%r\ %F\
-set paste
-set showmatch
+> 우선 
+> `$ vi ~/.vimrc`
+> 이 명령어를 치면, 최상위 루트에 vimrc가 생성된다
+
+내가 등록한 vimrc는 다음과 같다
+
+`set autoindent`
+`set cindent`
+`set nu`
+`set ts=2`
+`set shiftwidth=2`
+`" 마지막으로 수정된 곳에 커서를 위치함`
+`au BufReadPost *`
+`\ if line("'\"") > 0 && line("'\"") <= line("$") |`
+`\ exe "norm g`\"" |`
+`\ endif`
+`set laststatus=2 " 상태바 표시를 항상한다`
+`set statusline=\ %<%l:%v\ [%P]%=%a\ %h%m%r\ %F\`
+`set paste`
+`set showmatch`
 
 
 
