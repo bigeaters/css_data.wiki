@@ -1,4 +1,4 @@
-
+### vim vimrc 세팅하여 내 마음에 쏙 들게 사용해보자
 $ vi ~/.vimrc
 
 " Syntax Highlighting
