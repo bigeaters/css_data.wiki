@@ -1,0 +1,1 @@
+https://developer.mozilla.org/ko/docs/Mozilla/Mobile/Viewport_meta_tag
